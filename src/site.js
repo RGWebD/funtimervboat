@@ -24,8 +24,8 @@ $$('.split').forEach(el=>{if(el.dataset.done)return;el.dataset.done=1;
  const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=d.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(d.createTextNode(t));return}const s=d.createElement('span');s.className='w';const i=d.createElement('span');i.textContent=t;s.appendChild(i);f.appendChild(s)});c.replaceWith(f)}else if(c.nodeType===1&&!c.classList.contains('w'))walk(c)})};walk(el);
  $$('.w>span',el).forEach((s,i)=>s.style.transitionDelay=(i*.06)+'s')});
 // reveals
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-$$('.rv,.split').forEach(e=>RM?e.classList.add('in'):io.observe(e));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv,.split').forEach(e=>RM?e.classList.add('shown'):io.observe(e));
 // live status (America/New_York) Mon-Sat 9:30-17:00
 const OPEN=570,CLOSE=1020,DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 function nyNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));return{wd,m:(+g('hour')%24)*60+(+g('minute'))}}
