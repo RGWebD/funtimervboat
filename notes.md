@@ -1,0 +1,11 @@
+# Fun Time RV & Boat Sales: research notes (RGWebD demo, 2026-11-29)
+Sources and the facts taken from each:
+- Google Business Profile (https://maps.app.goo.gl/4z1LTqtvUDt9VhCC6): name, category RV dealer, 621 Park Ave Orange Park FL 32073, (904) 214-4035, Mon–Sat 9:30–5, Sun closed, "Repair services", credit/debit cards, wheelchair-accessible entrance + lot, 3.1★/39 reviews (NOT shown on site, Reese's call), reviews (see notes_gbp.md). Photos g01–g12.
+- Their old Wix site, archived (funtimervandboatsales.com is now a dead Wix domain):
+  - Home 2025-10-07: https://web.archive.org/web/20251007114616/https://www.funtimervandboatsales.com/ : "We're a family owned business that sells used motorhomes, travel trailers, and boats. We also do free-of-charge consignments"; "RV DEALER IN JACKSONVILLE FL"; "Let us help get you into the RV of your dreams!"; hours; ©2021. Photo w486 (Expedition + sign).
+  - Inventory 2025-11-12: https://web.archive.org/web/20251112170628/https://www.funtimervandboatsales.com/new-inventory : 2019 Entegra Emblem 36U, 2015 Thor Four Winds, 2016 K-Z Sportsmen, 2015 Forest River Wildwood (photos + descriptions). Shown on site only as "past listings".
+  - Financing 2025-11-12: https://web.archive.org/web/20251112162310/https://www.funtimervandboatsales.com/financing : generic "financing plans customized to your needs" copy. Site says only "ask about financing".
+- Sunbiz Daily (mirror of FL Division of Corporations): https://www.sunbizdaily.com/fictitious-names/G21000037526/fun-time-rv-boat-sales/ : fictitious name FUN TIME RV & BOAT SALES, owner FLORIDA MARINE & RV, LLC, 5906 Blanding Blvd Jacksonville 32244, registered 2021-03-17, expires 2026-12-31.
+- exa.ai place page: email floridamarineandrv@gmail.com, Facebook https://facebook.com/766035669907835 (unconfirmed; FB requires login).
+- BBB profile (https://www.bbb.org/us/fl/orange-park/profile/rv-dealers/fun-time-rv-and-boat-sales-0403-171826889): NOT used. It lists a different phone (904) 545-8303, "RV Outlet" alternate name, owner Jenny Costello, file opened 2010, C+ rating. Probably an older/different business at the address.
+- boat-dealers.org / Birdeye: aggregator text (brands, services) looked auto-generated, so NOT used.
