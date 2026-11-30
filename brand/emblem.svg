@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><g><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D62839"/><stop offset=".55" stop-color="#F2542D"/><stop offset="1" stop-color="#FFB238"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13809A"/><stop offset="1" stop-color="#0E5E6F"/></linearGradient>
+<clipPath id="ec"><circle cx="100" cy="100" r="84"/></clipPath></defs>
+<circle cx="100" cy="100" r="98" fill="#0B2230"/>
+<g clip-path="url(#ec)"><rect width="200" height="122" fill="url(#sky)"/>
+<path d="M54 120a46 46 0 0 1 92 0z" fill="#FFE3A3"/>
+<rect x="40" y="96" width="120" height="3.5" fill="#F67A3A"/><rect x="40" y="105" width="120" height="4.5" fill="#F98A3B"/><rect x="40" y="112.5" width="120" height="5" fill="#FC9C3B"/>
+<rect y="120" width="200" height="80" fill="url(#sea)"/>
+<path d="M95 120h10l38 70H57z" fill="#0B2230"/>
+<path d="M99 126h2l1 10h-4zM98.4 142h3.2l1.4 14h-6zM97.6 162h4.8l2 20h-8.8z" fill="#FFB238"/>
+<path d="M14 140q8-5 16 0t16 0 16 0M14 154q8-5 16 0t16 0 16 0M140 140q8-5 16 0t16 0 16 0M140 154q8-5 16 0t16 0 16 0" fill="none" stroke="#7FD1C7" stroke-width="3.5" stroke-linecap="round"/></g>
+<circle cx="100" cy="100" r="89" fill="none" stroke="#FFF3E0" stroke-width="3.5"/></g></svg>

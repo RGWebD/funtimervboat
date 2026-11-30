@@ -1,0 +1,33 @@
+# Fun Time RV & Boat Sales
+
+> Family-owned dealer of used motorhomes, travel trailers and boats at 621 Park Ave, Orange Park, FL 32073. Buy, sell, trade, and free-of-charge consignment for RVs and boats.
+
+## Contact
+- Phone: (904) 214-4035
+- Address: 621 Park Ave, Orange Park, FL 32073 (Orange Park is in Clay County, in the Jacksonville, Florida area)
+- Hours: Monday–Saturday 9:30 AM–5 PM; closed Sunday
+- Google Maps: https://www.google.com/maps/place/Fun+time+RV+%26+boat+sales/@30.182799,-81.7006958,15.52z/data=!4m6!3m5!1s0x88e5c7740526515d:0x1071c0e6829ca1fc!8m2!3d30.1829311!4d-81.7010968!16s%2Fg%2F11sg6lsnsk
+- Directions: https://www.google.com/maps/dir/?api=1&destination=Fun+time+RV+%26+boat+sales%2C+621+Park+Ave%2C+Orange+Park%2C+FL+32073
+- Facebook: https://www.facebook.com/766035669907835
+- Email (from a third-party business listing, unconfirmed): floridamarineandrv@gmail.com
+
+## Facts (with sources)
+- Sells used motorhomes, travel trailers and boats; family owned (their original website, archived: https://web.archive.org/web/20251007114616/https://www.funtimervandboatsales.com/)
+- Free-of-charge consignments (their original website)
+- Roadside sign reads "Buy · Sell · Trade · Consignment" (Google profile photos)
+- Financing: their original website invited buyers to ask about financing (https://web.archive.org/web/20251112162310/https://www.funtimervandboatsales.com/financing); call for current options
+- Repair services: listed on their Google Business Profile
+- Payments: credit cards, debit cards (Google Business Profile)
+- Accessibility: wheelchair-accessible entrance and parking lot (Google Business Profile)
+- Trade name: Florida fictitious name of Florida Marine & RV, LLC, registered 2021 (as published at https://www.sunbizdaily.com/fictitious-names/G21000037526/fun-time-rv-boat-sales/; please confirm)
+- Inventory changes; the site shows four past listings from their old website as examples only, not current stock.
+
+## Pages
+- Home: https://rgwebd.github.io/funtimervboat/
+- Buy (types, past listings, visit checklist, financing note): https://rgwebd.github.io/funtimervboat/buy.html
+- Sell & Consign (free consignment, text-ready form): https://rgwebd.github.io/funtimervboat/consign.html
+- About & Visit (hours, map, payments, accessibility): https://rgwebd.github.io/funtimervboat/visit.html
+- Reviews (Google reviews quoted word for word): https://rgwebd.github.io/funtimervboat/reviews.html
+- FAQ: https://rgwebd.github.io/funtimervboat/faq.html
+
+Note: this is a design preview built by RGWebD from public information.
