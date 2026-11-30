@@ -1,7 +1,7 @@
 import asyncio,sys
 from playwright.async_api import async_playwright
 BASE=sys.argv[1]; TAG=sys.argv[2]; OUT='/workspace/lead4/qa/shots'
-JOBS=[('index.html',1440,900,None),('index.html',1440,900,'#rigs'),('index.html',390,844,'#rigs'),('index.html',1440,900,'.roadtl')]
+JOBS=[('index.html',1440,900,None),('index.html',390,844,None),('index.html',1440,900,'#rigs'),('index.html',1440,900,'.roadtl'),('visit.html',1440,900,'.hsfr'),('consign.html',1440,900,'#form'),('buy.html',390,844,'.units'),('visit.html',1440,900,'.map')]
 async def m():
   async with async_playwright() as p:
     b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])

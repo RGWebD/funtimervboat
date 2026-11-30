@@ -14,7 +14,7 @@ ADDR=f'{STREET}, {CITY}, {REGION} {ZIP}'
 LAT,LNG=30.1829311,-81.7010968
 MAPS='https://www.google.com/maps/place/Fun+time+RV+%26+boat+sales/@30.182799,-81.7006958,15.52z/data=!4m6!3m5!1s0x88e5c7740526515d:0x1071c0e6829ca1fc!8m2!3d30.1829311!4d-81.7010968!16s%2Fg%2F11sg6lsnsk'
 DIR='https://www.google.com/maps/dir/?api=1&destination=Fun+time+RV+%26+boat+sales%2C+621+Park+Ave%2C+Orange+Park%2C+FL+32073'
-EMBED='https://www.google.com/maps?q=Fun+time+RV+%26+boat+sales,+621+Park+Ave,+Orange+Park,+FL+32073&z=16&output=embed'
+EMBED='https://www.google.com/maps?q=621+Park+Ave,+Orange+Park,+FL+32073&z=16&output=embed'  # address only, so Google's place card doesn't show the star rating
 FB='https://www.facebook.com/766035669907835'
 OLD='https://web.archive.org/web/20251007114616/https://www.funtimervandboatsales.com/'
 OLDINV='https://web.archive.org/web/20251112170628/https://www.funtimervandboatsales.com/new-inventory'
