@@ -258,10 +258,10 @@ def consign():
 
 def visit():
     hrs=''.join(f'<tr data-d="{n}"><td>{d}</td><td>{t}</td></tr>' for d,n,t in HOURS)
-    pins=[('17%','14%','21%','The sign','Red “FUN TIME” over a boat and a motorhome. You can’t miss it on Park Ave.'),
-          ('44%','30%','30%','621 on the post','The street number sits right under the sign, above 214-4035.'),
-          ('22%','50%','47%','Park Ave frontage','The lot sits right on Park Ave in Orange Park.'),
-          ('70%','72%','72%','Brick-paved lot','Motorhomes and trailers park on the brick pavers. Walk right in.')]
+    pins=[('34%','22%','22%','The sign','Red “FUN TIME” over a boat and a motorhome. You can’t miss it on Park Ave.'),
+          ('45%','36%','36%','621 on the post','The street number sits right under the sign, above 214-4035.'),
+          ('14%','50%','50%','Park Ave frontage','The lot sits right on Park Ave in Orange Park.'),
+          ('58%','84%','84%','Brick-paved lot','Motorhomes and trailers park on the brick pavers. Walk right in.')]
     ph=''.join(f'<div class="hsp" style="--x:{x};--y:{y}"><button aria-label="{E(t)}">+</button><span class="hl" role="tooltip"><b>{t}</b>{E(p)}</span></div>' for x,y,ym,t,p in pins)
     body=f'''{phero('About & Visit','Family owned · Orange Park','Right here on','Park Ave','“We’re a family owned business that sells used motorhomes, travel trailers, and boats.” That’s how Fun Time described itself on its original website. Here’s how to find the lot.','office-lot','The Fun Time sales office and a fifth wheel on the brick-paved lot')}
 <section class="sec"><div class="wrap two"><div class="hsfr rv">{img('roadside-sign','The Fun Time roadside sign with a Fleetwood Bounder motorhome on Park Ave')}{ph}</div>
@@ -273,7 +273,7 @@ def visit():
 <table class="hours"><caption class="sr">Opening hours</caption>{hrs}</table><p style="color:var(--mut);font-size:14.5px;margin-top:14px">Holiday hours may vary. Call ahead to be sure.</p>
 <div class="ctas" style="margin-top:24px"><a class="btn call" href="{TEL}">{I['phone']}Call {PHONE}</a><a class="btn ghost" href="{DIR}" target="_blank" rel="noopener" style="color:var(--teal)">{I['pin']}Directions</a></div></div>
 <div class="rv" data-d="1"><div class="map"><iframe title="Map to Fun Time RV & Boat Sales, 621 Park Ave, Orange Park FL" src="{EMBED}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><p style="margin-top:14px;font-weight:600">{ADDR}</p></div></div></section>
-<section class="sec"><div class="wrap two"><div class="rv" style="border-radius:26px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:1300/1430;max-height:640px">{img('office-621','The small sales office at 621 Park Ave framed by palm trees')}</div>
+<section class="sec"><div class="wrap two"><div class="rv offimg" style="border-radius:26px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:1/1">{img('office-621','The small sales office at 621 Park Ave framed by palm trees')}</div>
 <div><span class="eyebrow rv">The office</span><h2 class="split" style="margin:14px 0 20px">Small lot, <span class="scr">family run</span></h2><p class="lead rv">The sales office is the little building with “621” on the porch post, tucked under the palms behind the lot. The sign artwork below is what you’ll see from the road.</p>
 <div class="signcard rv" style="margin-top:30px;max-width:460px">{img('sign-art','Fun Time RV & Boat Sales sign artwork: Buy, Sell, Trade, Consignment, 904.214.4035')}<p>Their roadside sign: Buy · Sell · Trade · Consignment</p></div>
 <p style="color:var(--mut);font-size:14px;margin-top:26px">Fun Time RV &amp; Boat Sales is listed as a Florida fictitious name (trade name) of Florida Marine &amp; RV, LLC, registered in 2021. <a href="{SUNBIZ}" target="_blank" rel="noopener" style="color:var(--teal)">Source</a> <span class="chip amber">As published, please confirm</span></p></div></div></section>
